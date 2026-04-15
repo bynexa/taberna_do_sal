@@ -3,14 +3,14 @@ const AboutSection = () => {
     <section className="bg-secondary py-24 px-4">
       <div className="mx-auto max-w-3xl text-center">
         <h2 className="font-heading text-4xl font-semibold text-foreground md:text-5xl">
-          A Nossa História
+          Uma mesa com memória
         </h2>
         <div className="mx-auto mt-6 h-0.5 w-16 bg-accent" />
         <p className="mt-10 font-body text-lg leading-relaxed text-muted-foreground">
-          Fundada em 1998 no coração de Leiria, a Taberna do Sal nasceu do sonho de uma família que sempre acreditou na força da cozinha tradicional portuguesa. Com raízes nas receitas transmitidas de geração em geração, o nosso restaurante celebra os sabores autênticos do campo e do mar.
+          A Taberna do Sal nasceu para servir comida portuguesa honesta, feita com tempo, respeito pelo produto e atenção ao detalhe.
         </p>
         <p className="mt-6 font-body text-lg leading-relaxed text-muted-foreground">
-          Cada prato que servimos conta uma história — de mãos que amassam, de panelas que fervem lentamente, de ingredientes cultivados com carinho pelos produtores locais. Na Taberna do Sal, comer é um ato de memória e de amor.
+          Entre a cozinha tradicional, o peixe fresco e os pratos de brasa, procuramos criar uma experiência simples e calorosa, da primeira entrada ao último café.
         </p>
       </div>
     </section>

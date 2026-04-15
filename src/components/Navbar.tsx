@@ -19,11 +19,11 @@ const Navbar = () => {
   return (
     <nav
       className={`fixed top-0 z-50 w-full transition-all duration-300 ${
-        scrolled ? "bg-foreground/90 backdrop-blur-md py-3" : "bg-transparent py-5"
+        scrolled ? "bg-foreground/90 py-3 backdrop-blur-md" : "bg-transparent py-5"
       }`}
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6">
-        <a href="#" className="font-heading text-lg text-primary-foreground">
+        <a href="#" className="font-heading text-lg tracking-wide text-primary-foreground">
           Taberna do Sal
         </a>
         <div className="hidden gap-8 md:flex">

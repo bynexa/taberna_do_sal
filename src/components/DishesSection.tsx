@@ -4,18 +4,18 @@ import dishPastel from "@/assets/dish-pastel.jpg";
 
 const dishes = [
   {
-    name: "Bacalhau à Taberna",
-    description: "Lombo de bacalhau confitado em azeite virgem extra, com batata a murro e grelos salteados.",
+    name: "Bacalhau à casa",
+    description: "Bacalhau confitado em azeite, com batata a murro, grelos salteados e o conforto de um prato clássico.",
     image: dishBacalhau,
   },
   {
-    name: "Polvo à Lagareiro",
-    description: "Tentáculos de polvo grelhados na brasa, servidos com batata ao murro e azeite de alho.",
+    name: "Polvo à lagareiro",
+    description: "Polvo grelhado na brasa, servido com batata a murro e azeite de alho em dose generosa.",
     image: dishPolvo,
   },
   {
-    name: "Pastel de Nata Artesanal",
-    description: "Receita tradicional com massa folhada crocante, creme de ovos e um toque de canela.",
+    name: "Pastel de nata artesanal",
+    description: "Massa folhada crocante, creme de ovos e canela no ponto certo para fechar a refeição.",
     image: dishPastel,
   },
 ];
@@ -25,10 +25,10 @@ const DishesSection = () => {
     <section className="bg-background py-24 px-4">
       <div className="mx-auto max-w-6xl">
         <h2 className="text-center font-heading text-4xl font-semibold text-foreground md:text-5xl">
-          Os Nossos Pratos
+          Os sabores da casa
         </h2>
         <p className="mx-auto mt-4 max-w-xl text-center font-body text-muted-foreground">
-          Sabores autênticos da cozinha portuguesa, preparados com ingredientes frescos e locais.
+          Uma seleção curta e direta, com pratos que respeitam a tradição e dão destaque ao produto.
         </p>
         <div className="mt-16 grid gap-10 md:grid-cols-3">
           {dishes.map((dish) => (

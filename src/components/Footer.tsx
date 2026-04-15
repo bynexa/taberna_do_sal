@@ -2,11 +2,11 @@ import { Facebook, Instagram, Mail } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="bg-foreground py-12 px-4 text-primary-foreground/70">
+    <footer className="bg-foreground px-4 py-12 text-primary-foreground/70">
       <div className="mx-auto max-w-6xl flex flex-col items-center gap-6 md:flex-row md:justify-between">
         <div className="text-center md:text-left">
           <p className="font-heading text-xl text-primary-foreground">Taberna do Sal</p>
-          <p className="mt-1 font-body text-sm">Leiria, Portugal · Desde 1998</p>
+          <p className="mt-1 font-body text-sm">Leiria, Portugal · Cozinha portuguesa com brasa e mar</p>
         </div>
         <div className="flex gap-5">
           <a href="#" aria-label="Facebook" className="transition-colors hover:text-accent">

@@ -4,11 +4,10 @@ const InfoSection = () => {
   return (
     <section className="bg-background py-24 px-4">
       <div className="mx-auto max-w-6xl grid gap-16 md:grid-cols-2">
-        {/* Horário */}
         <div>
-          <div className="flex items-center gap-3 mb-6">
+          <div className="mb-6 flex items-center gap-3">
             <Clock className="h-6 w-6 text-accent" />
-            <h2 className="font-heading text-3xl font-semibold text-foreground">Horário</h2>
+            <h2 className="font-heading text-3xl font-semibold text-foreground">Horário de abertura</h2>
           </div>
           <div className="space-y-4 font-body text-muted-foreground">
             <div className="flex justify-between border-b border-border pb-3">
@@ -30,13 +29,12 @@ const InfoSection = () => {
           </div>
         </div>
 
-        {/* Localização */}
         <div>
-          <div className="flex items-center gap-3 mb-6">
+          <div className="mb-6 flex items-center gap-3">
             <MapPin className="h-6 w-6 text-accent" />
             <h2 className="font-heading text-3xl font-semibold text-foreground">Localização</h2>
           </div>
-          <p className="font-body text-muted-foreground mb-6">
+          <p className="mb-6 font-body text-muted-foreground">
             Rua Barão de Viamonte, 23<br />
             2400-091 Leiria, Portugal
           </p>

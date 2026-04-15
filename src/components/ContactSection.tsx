@@ -21,7 +21,7 @@ const ContactSection = () => {
           Reservar Mesa
         </h2>
         <p className="mx-auto mt-4 max-w-md text-center font-body text-muted-foreground">
-          Preencha o formulário e entraremos em contacto para confirmar a sua reserva.
+          Diga-nos quando quer vir e nós tratamos do resto.
         </p>
         <form onSubmit={handleSubmit} className="mt-12 space-y-5">
           <div className="grid gap-5 md:grid-cols-2">
@@ -73,7 +73,7 @@ const ContactSection = () => {
               size="lg"
               className="bg-primary px-12 py-6 font-body text-sm uppercase tracking-widest text-primary-foreground hover:bg-primary/90"
             >
-              Enviar Reserva
+              Pedir Reserva
             </Button>
           </div>
         </form>

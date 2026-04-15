@@ -1,3 +1,3 @@
-# Welcome to your Lovable project
+# Taberna do Sal
 
-TODO: Document your project here
+Landing page da Taberna do Sal.
