@@ -1,16 +1,21 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import Hero from "@/components/Hero";
+import Classes from "@/components/Classes";
+import Pricing from "@/components/Pricing";
+import Instructors from "@/components/Instructors";
+import Testimonials from "@/components/Testimonials";
+import TrialForm from "@/components/TrialForm";
+import Footer from "@/components/Footer";
 
-// IMPORTANT: Fully REPLACE this with your own code
-const PlaceholderIndex = () => {
-  // PLACEHOLDER: Replace this entire return statement with the user's app.
-  // The inline background color is intentionally not part of the design system.
-  return (
-    <div className="flex min-h-screen items-center justify-center" style={{ backgroundColor: '#fcfbf8' }}>
-      <img data-lovable-blank-page-placeholder="REMOVE_THIS" src="/placeholder.svg" alt="Your app will live here!" />
-    </div>
-  );
-};
-
-const Index = PlaceholderIndex;
+const Index = () => (
+  <main className="min-h-screen bg-background text-foreground overflow-x-hidden">
+    <Hero />
+    <Classes />
+    <Pricing />
+    <Instructors />
+    <Testimonials />
+    <TrialForm />
+    <Footer />
+  </main>
+);
 
 export default Index;
